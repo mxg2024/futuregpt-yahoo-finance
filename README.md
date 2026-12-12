@@ -1,1 +1,2 @@
-# futuregpt-yahoo-finance
+# FutureGPT Yahoo Finance API
+Deploy from a private GitHub repository on Render using render.yaml (Blueprint). Set API_TOKEN as a strong secret in Render; never commit it. The health endpoint checks the app only, not Yahoo. Use Bearer authentication for /history. Test both 1h and 1d with GC=F, CL=F, SI=F, NG=F and other Yahoo symbols. OpenAPI is available at /openapi.json. Validate timestamps, null indicators and actual contract identity before trading. Latest bars may be unfinished; no real-time guarantee, no automatic contract rollover calendar. Yahoo's terms and yfinance limitations apply; personal research only. Free hosting may sleep and Yahoo may rate-limit cloud IPs.
